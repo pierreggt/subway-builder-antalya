@@ -1,0 +1,21 @@
+{
+    "code": "ANT",
+    "name": "Antalya",
+    "bbox": [
+        30.55,
+        36.82,
+        30.95,
+        36.98
+    ],
+    "description": "Map of the Antalya metropolitan area on Turkey's Mediterranean coast, from Konyaalti to the airport and Kundu.",
+    "population": 841300,
+    "initialViewState": {
+        "latitude": 36.8969,
+        "longitude": 30.7133,
+        "zoom": 12,
+        "bearing": 0
+    },
+    "creator": "pierreggt",
+    "version": "1.0.0",
+    "country": "TR"
+}
